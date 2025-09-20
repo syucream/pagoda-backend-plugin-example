@@ -32,7 +32,7 @@ dependencies = [
 ]
 requires-python = ">=3.8"
 
-[project.entry-points."airone.plugins"]
+[project.entry-points."pagoda.plugins"]
 hello-world = "pagoda_hello_world_plugin.plugin:HelloWorldPlugin"
 
 [project.urls]

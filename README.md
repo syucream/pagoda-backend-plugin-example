@@ -138,7 +138,7 @@ This plugin uses Python entry points for automatic discovery:
 
 ```python
 entry_points={
-    'airone.plugins': [
+    'pagoda.plugins': [
         'hello-world = pagoda_hello_world_plugin:HelloWorldPlugin',
     ],
 }
