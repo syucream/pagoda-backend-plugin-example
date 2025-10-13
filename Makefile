@@ -1,7 +1,7 @@
 .PHONY: help clean sync install test build
 
-PLUGIN_NAME = pagoda-hello-world-plugin
-PLUGIN_PACKAGE = pagoda_hello_world_plugin
+PLUGIN_NAME = pagoda-echo-plugin
+PLUGIN_PACKAGE = pagoda_echo_plugin
 
 help: ## Show this help message
 	@echo "Available commands:"
@@ -24,7 +24,7 @@ install: sync ## Install plugin from source
 
 test: ## Run plugin unit tests
 	@echo "Testing plugin import..."
-	uv run python -c "from $(PLUGIN_PACKAGE).plugin import HelloWorldPlugin; p = HelloWorldPlugin(); print(f'✓ {p.name} v{p.version} loaded successfully')"
+	uv run python -c "from $(PLUGIN_PACKAGE).plugin import EchoPlugin; p = EchoPlugin(); print(f'✓ {p.name} v{p.version} loaded successfully')"
 	@echo "Testing plugin hooks..."
 	uv run python -c "from $(PLUGIN_PACKAGE).hooks import after_entry_create; print('✓ Hook functions importable')"
 
