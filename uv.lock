@@ -122,7 +122,7 @@ wheels = [
 ]
 
 [[package]]
-name = "pagoda-hello-world-plugin"
+name = "pagoda-echo-plugin"
 version = "1.0.0"
 source = { editable = "." }
 dependencies = [

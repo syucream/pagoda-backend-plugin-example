@@ -1,7 +1,7 @@
 [project]
-name = "pagoda-hello-world-plugin"
+name = "pagoda-echo-plugin"
 version = "1.0.0"
-description = "Hello World Plugin for Pagoda"
+description = "Echo Plugin for Pagoda - A simple plugin that echoes back request data"
 readme = "README.md"
 license = {text = "MIT"}
 authors = [
@@ -24,7 +24,7 @@ classifiers = [
     "Topic :: Internet :: WWW/HTTP",
     "Topic :: Internet :: WWW/HTTP :: Dynamic Content",
 ]
-keywords = ["pagoda", "plugin", "development", "api"]
+keywords = ["pagoda", "plugin", "development", "api", "echo"]
 dependencies = [
     "pagoda-plugin-sdk",
     "Django>=3.2",
@@ -33,7 +33,7 @@ dependencies = [
 requires-python = ">=3.8"
 
 [project.entry-points."pagoda.plugins"]
-hello-world = "pagoda_hello_world_plugin.plugin:HelloWorldPlugin"
+echo = "pagoda_echo_plugin.plugin:EchoPlugin"
 
 [project.urls]
 Homepage = "https://github.com/syucream/pagoda-backend-plugin-example"
@@ -49,4 +49,4 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["pagoda_hello_world_plugin"]
+packages = ["pagoda_echo_plugin"]
